@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "nats",
-  "image": "readystack/nats:v2.15.3-CE-ubuntu24.04-r4",
+  "image": "readystack/nats:v2.15.3-CE-ubuntu24.04-r5",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/nats-io/nats-server",
@@ -17,8 +17,8 @@
     "_vendor_note": "vendor/ is NOT committed (eleven direct modules), so the vendor stage runs `go mod tidy -e && go mod vendor`.",
     "_build_note": "Upstream's release build (.goreleaser.yml): CGO_ENABLED=0, -trimpath, ldflags `-w -X server.gitCommit={{.ShortCommit}} -X server.serverVersion={{.Tag}}`. server/const.go also fills gitCommit from the Go build's vcs.revision (7 characters); this build's tree has no .git, so the commit is stamped.",
     "commit": "2a9066eb57ff4aa50d8e6a979bdfbd6a8b9db251",
-    "source_date_epoch": 1795161145,
-    "source_date_epoch_provenance": "the time release v2.15.3-CE-ubuntu24.04-r4 was cut (2026-11-20T07:52:25Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2a9066eb57ff, dated 2026-11-11T11:09:33Z (source.commit_epoch).",
+    "source_date_epoch": 1796194193,
+    "source_date_epoch_provenance": "the time release v2.15.3-CE-ubuntu24.04-r5 was cut (2026-12-02T06:49:53Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2a9066eb57ff, dated 2026-11-11T11:09:33Z (source.commit_epoch).",
     "commit_epoch": 1794395373,
     "source_date_epoch_basis": "release-cut"
   },
