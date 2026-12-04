@@ -4,6 +4,16 @@
       "min_version": "2.39-0ubuntu8.12",
       "package": "libc6",
       "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "libssl3t64",
+      "reason": "USN-9466-1: libssl3t64 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "openssl",
+      "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
     }
   ],
   "binaries_from_component_images": [],
@@ -23,7 +33,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1348,
+  "chain_id": 1434,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -66,9 +76,9 @@
     "go_version_required": "1.26.0",
     "ref": "v2.15.3",
     "repo": "https://github.com/nats-io/nats-server",
-    "source_date_epoch": 1796194193,
+    "source_date_epoch": 1796332965,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v2.15.3-CE-ubuntu24.04-r5 was cut (2026-12-02T06:49:53Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2a9066eb57ff, dated 2026-11-11T11:09:33Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v2.15.3-CE-ubuntu24.04-r6 was cut (2026-12-03T21:22:45Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2a9066eb57ff, dated 2026-11-11T11:09:33Z (source.commit_epoch)."
   },
   "version": "v2.15.3"
 }

@@ -6,13 +6,13 @@
 
 # NATS: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/nats:v2.15.3-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/nats:v2.15.3-CE-ubuntu24.04-r6`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v2.15.3-CE-ubuntu24.04-r5](https://github.com/readystack-dev/nats/releases/tag/v2.15.3-CE-ubuntu24.04-r5)
-- Image: [`docker.io/readystack/nats:v2.15.3-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/nats/tags), manifest digest `sha256:44719dab8838f004e9f3e54e63e6be890ab0b8ca72565d3a9529b42271fb7e06`
+- Release: [v2.15.3-CE-ubuntu24.04-r6](https://github.com/readystack-dev/nats/releases/tag/v2.15.3-CE-ubuntu24.04-r6)
+- Image: [`docker.io/readystack/nats:v2.15.3-CE-ubuntu24.04-r6`](https://hub.docker.com/r/readystack/nats/tags), manifest digest `sha256:117a3b5c9be9bd5b46ba1676b354119969f44bb8622c235e73d088e7801abd0b`
 - Product page: https://readystack.dev/products/nats
 - Source and build recipe: https://readystack.dev/products/nats/recipe
-- Build trail: https://readystack.dev/products/nats/trail/v2.15.3-CE-ubuntu24.04-r5
+- Build trail: https://readystack.dev/products/nats/trail/v2.15.3-CE-ubuntu24.04-r6
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=nats
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/nats-io/nats-ser
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-04 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 11 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`nats`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/nats.
@@ -45,7 +45,7 @@ NATS is distributed under its upstream licence (Apache-2.0); the kit contains up
 
 ## Download
 
-From the [v2.15.3-CE-ubuntu24.04-r5 release](https://github.com/readystack-dev/nats/releases/tag/v2.15.3-CE-ubuntu24.04-r5): `ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r5.tar.gz` (440.7 MB), SHA-256 `81fef6c59c183d0c7aad980dfa6d2a9cb46007ee303bedf9fb32f1bda9ec39f4`.
+From the [v2.15.3-CE-ubuntu24.04-r6 release](https://github.com/readystack-dev/nats/releases/tag/v2.15.3-CE-ubuntu24.04-r6): `ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r6.tar.gz` (440.7 MB), SHA-256 `8e1be97e3023cf37d537a13c7e0d04445615d27558a8a744ef69f43912805e42`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r5.rebuild.json.sigstore ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r5.rebuild.json
+  --bundle ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r6.rebuild.json.sigstore ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r6.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r5.tar.gz
-cd v2.15.3-CE-ubuntu24.04-r5
+tar -xpzf ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r6.tar.gz
+cd v2.15.3-CE-ubuntu24.04-r6
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r5.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-nats-v2.15.3-CE-ubuntu24.04-r6.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
