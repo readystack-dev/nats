@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fnats-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/nats) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/nats)](https://hub.docker.com/r/readystack/nats)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fnats-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/nats) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/nats)](https://hub.docker.com/r/readystack/nats) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/nats) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # NATS: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/nats:v2.15.4-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [v2.15.4-CE-ubuntu24.04-r1](https://github.com/readystack-dev/nats/releases/tag/v2.15.4-CE-ubuntu24.04-r1)
-- Image: [`docker.io/readystack/nats:v2.15.4-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/nats/tags), manifest digest `sha256:fe00312c85031e29848f7cebf26f909eb1e4b5786882ef2e1999f181f2c45c35`
+- Image: [`docker.io/readystack/nats:v2.15.4-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/nats/tags), manifest digest `sha256:8b32d935e30556d50d6a3f8b032cefa776f23b6ac75d9608f2018ee3fd698f8b`
 - Product page: https://readystack.dev/products/nats
+- Source and build recipe: https://readystack.dev/products/nats/recipe
+- Build trail: https://readystack.dev/products/nats/trail/v2.15.4-CE-ubuntu24.04-r1
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=nats
 
 ## The image
@@ -26,6 +28,18 @@ NATS is a simple, secure, open-source messaging system. Applications connect to 
 A typical use: A team splits an application into small services. Instead of each service keeping a list of the others' addresses, services publish and subscribe on named NATS subjects; a new service joins by subscribing, and nothing else has to be reconfigured.
 
 From the upstream project's own description: https://github.com/nats-io/nats-server, https://docs.nats.io/nats-concepts/what-is-nats.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-26 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 11 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`nats`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-26; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/nats.
 
 NATS is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
