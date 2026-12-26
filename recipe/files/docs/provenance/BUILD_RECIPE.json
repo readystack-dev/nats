@@ -1,11 +1,11 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "nats",
-  "image": "readystack/nats:v2.15.3-CE-ubuntu24.04-r8",
+  "image": "readystack/nats:v2.15.4-CE-ubuntu24.04-r1",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/nats-io/nats-server",
-    "ref": "v2.15.3",
+    "ref": "v2.15.4",
     "builder_image": "golang:1.27.5-bookworm",
     "go_module_root": "github.com/nats-io/nats-server/v2",
     "go_version_required": "1.26.0",
@@ -16,10 +16,10 @@
     "_version_note": "v2.15.1 is the latest GA (2026-10-09). go.mod declares `go 1.26.0` and `toolchain go1.26.8`; upstream's .goreleaser.yml builds its releases with GOTOOLCHAIN=go1.27.2 and its v2.15.1 release binary reports go1.27.2, so the builder is golang:1.27.3-bookworm, the latest patch of the line upstream releases with. Under GOTOOLCHAIN=local a toolchain directive older than the local Go is satisfied. No go.work. 2026-10-27, v2.15.2 (2026-10-26): go.mod still declares `go 1.26.0`, now with `toolchain go1.26.10`, and upstream's .goreleaser.yml builds it with GOTOOLCHAIN=go1.27.3, the builder's Go.",
     "_vendor_note": "vendor/ is NOT committed (eleven direct modules), so the vendor stage runs `go mod tidy -e && go mod vendor`.",
     "_build_note": "Upstream's release build (.goreleaser.yml): CGO_ENABLED=0, -trimpath, ldflags `-w -X server.gitCommit={{.ShortCommit}} -X server.serverVersion={{.Tag}}`. server/const.go also fills gitCommit from the Go build's vcs.revision (7 characters); this build's tree has no .git, so the commit is stamped.",
-    "commit": "2a9066eb57ff4aa50d8e6a979bdfbd6a8b9db251",
-    "source_date_epoch": 1798104176,
-    "source_date_epoch_provenance": "the time release v2.15.3-CE-ubuntu24.04-r8 was cut (2026-12-24T09:22:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2a9066eb57ff, dated 2026-11-11T11:09:33Z (source.commit_epoch).",
-    "commit_epoch": 1794395373,
+    "commit": "0045630c9d65e23d6173642b071d4c5d78d0de87",
+    "source_date_epoch": 1798251759,
+    "source_date_epoch_provenance": "the time release v2.15.4-CE-ubuntu24.04-r1 was cut (2026-12-26T02:22:39Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0045630c9d65, dated 2026-12-15T13:18:37Z (source.commit_epoch).",
+    "commit_epoch": 1797340717,
     "source_date_epoch_basis": "release-cut"
   },
   "binaries_from_source": [

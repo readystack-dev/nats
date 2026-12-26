@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "nats",
   "repo": "https://github.com/nats-io/nats-server",
-  "ref": "v2.15.3",
-  "commit": "2a9066eb57ff4aa50d8e6a979bdfbd6a8b9db251",
+  "ref": "v2.15.4",
+  "commit": "0045630c9d65e23d6173642b071d4c5d78d0de87",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,

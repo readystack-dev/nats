@@ -100,8 +100,8 @@ docs/source-acquisition/source/.github/ISSUE_TEMPLATE/config.yml
 docs/source-acquisition/source/.github/ISSUE_TEMPLATE/defect.yml
 docs/source-acquisition/source/.github/ISSUE_TEMPLATE/proposal.yml
 docs/source-acquisition/source/.github/PULL_REQUEST_TEMPLATE.md
-docs/source-acquisition/source/.github/actions/nightly-release/action.yaml
 docs/source-acquisition/source/.github/dependabot.yml
+docs/source-acquisition/source/.github/workflows/actions.lock
 docs/source-acquisition/source/.github/workflows/claude.yml
 docs/source-acquisition/source/.github/workflows/cov.yaml
 docs/source-acquisition/source/.github/workflows/long-tests.yaml
@@ -728,8 +728,8 @@ vendored/nats-src/.github/ISSUE_TEMPLATE/config.yml
 vendored/nats-src/.github/ISSUE_TEMPLATE/defect.yml
 vendored/nats-src/.github/ISSUE_TEMPLATE/proposal.yml
 vendored/nats-src/.github/PULL_REQUEST_TEMPLATE.md
-vendored/nats-src/.github/actions/nightly-release/action.yaml
 vendored/nats-src/.github/dependabot.yml
+vendored/nats-src/.github/workflows/actions.lock
 vendored/nats-src/.github/workflows/claude.yml
 vendored/nats-src/.github/workflows/cov.yaml
 vendored/nats-src/.github/workflows/long-tests.yaml
@@ -1370,8 +1370,9 @@ vendored/nats-src/vendor/github.com/klauspost/compress/flate/fast_encoder.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/huffman_bit_writer.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/huffman_code.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/inflate.go
-vendored/nats-src/vendor/github.com/klauspost/compress/flate/inflate_gen.go
+vendored/nats-src/vendor/github.com/klauspost/compress/flate/inflate_fast.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/level1.go
+vendored/nats-src/vendor/github.com/klauspost/compress/flate/level10.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/level2.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/level3.go
 vendored/nats-src/vendor/github.com/klauspost/compress/flate/level4.go
@@ -1401,6 +1402,7 @@ vendored/nats-src/vendor/github.com/klauspost/compress/s2/encode_all.go
 vendored/nats-src/vendor/github.com/klauspost/compress/s2/encode_asm.go
 vendored/nats-src/vendor/github.com/klauspost/compress/s2/encode_best.go
 vendored/nats-src/vendor/github.com/klauspost/compress/s2/encode_better.go
+vendored/nats-src/vendor/github.com/klauspost/compress/s2/encode_better_small.go
 vendored/nats-src/vendor/github.com/klauspost/compress/s2/encode_go.go
 vendored/nats-src/vendor/github.com/klauspost/compress/s2/encodeblock_amd64.s
 vendored/nats-src/vendor/github.com/klauspost/compress/s2/encodeblock_arm64.s
@@ -1431,6 +1433,7 @@ vendored/nats-src/vendor/github.com/nats-io/jwt/v2/LICENSE
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/Makefile
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/account_claims.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/activation_claims.go
+vendored/nats-src/vendor/github.com/nats-io/jwt/v2/algorithm_bindings.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/authorization_claims.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/claims.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/creds_utils.go
@@ -1444,6 +1447,7 @@ vendored/nats-src/vendor/github.com/nats-io/jwt/v2/exports.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/genericlaims.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/header.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/imports.go
+vendored/nats-src/vendor/github.com/nats-io/jwt/v2/normalize.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/operator_claims.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/revocation_list.go
 vendored/nats-src/vendor/github.com/nats-io/jwt/v2/signingkeys.go
@@ -1518,6 +1522,8 @@ vendored/nats-src/vendor/github.com/nats-io/nkeys/crc16.go
 vendored/nats-src/vendor/github.com/nats-io/nkeys/creds_utils.go
 vendored/nats-src/vendor/github.com/nats-io/nkeys/dependencies.md
 vendored/nats-src/vendor/github.com/nats-io/nkeys/errors.go
+vendored/nats-src/vendor/github.com/nats-io/nkeys/inspect.go
+vendored/nats-src/vendor/github.com/nats-io/nkeys/interop.go
 vendored/nats-src/vendor/github.com/nats-io/nkeys/keypair.go
 vendored/nats-src/vendor/github.com/nats-io/nkeys/nkeys.go
 vendored/nats-src/vendor/github.com/nats-io/nkeys/public.go
@@ -1646,8 +1652,7 @@ vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_riscv64.s
 vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_s390x.go
 vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_s390x.s
 vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_sparc64.go
-vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_wasm.go
-vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_wasm32.go
+vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_wasmx.go
 vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_windows.go
 vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_windows_arm64.go
 vendored/nats-src/vendor/golang.org/x/sys/cpu/cpu_x86.go

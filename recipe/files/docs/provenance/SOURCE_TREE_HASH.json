@@ -2,8 +2,8 @@
   "schema": "kitforge.source_tree_hash.v1",
   "slug": "nats",
   "repo": "https://github.com/nats-io/nats-server",
-  "ref": "v2.15.3",
-  "commit": "2a9066eb57ff4aa50d8e6a979bdfbd6a8b9db251",
-  "tree_listing_sha256": "5b9cc2ec65654263c7b6900c150bd7fcbc5496b880f245a3d82459e96b491718",
+  "ref": "v2.15.4",
+  "commit": "0045630c9d65e23d6173642b071d4c5d78d0de87",
+  "tree_listing_sha256": "c89361ed07b959a5dcfa5a92275716a661455d2bfa49f42d76d8f444232d7a08",
   "file_count": 598
 }

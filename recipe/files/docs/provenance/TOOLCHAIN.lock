@@ -38,7 +38,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1725,
+  "chain_id": 1774,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -75,15 +75,15 @@
       "GOTOOLCHAIN": "local"
     },
     "builder_image": "golang:1.27.5-bookworm",
-    "commit": "2a9066eb57ff4aa50d8e6a979bdfbd6a8b9db251",
-    "commit_epoch": 1794395373,
+    "commit": "0045630c9d65e23d6173642b071d4c5d78d0de87",
+    "commit_epoch": 1797340717,
     "go_module_root": "github.com/nats-io/nats-server/v2",
     "go_version_required": "1.26.0",
-    "ref": "v2.15.3",
+    "ref": "v2.15.4",
     "repo": "https://github.com/nats-io/nats-server",
-    "source_date_epoch": 1798104176,
+    "source_date_epoch": 1798251759,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v2.15.3-CE-ubuntu24.04-r8 was cut (2026-12-24T09:22:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 2a9066eb57ff, dated 2026-11-11T11:09:33Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v2.15.4-CE-ubuntu24.04-r1 was cut (2026-12-26T02:22:39Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 0045630c9d65, dated 2026-12-15T13:18:37Z (source.commit_epoch)."
   },
-  "version": "v2.15.3"
+  "version": "v2.15.4"
 }
